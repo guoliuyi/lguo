@@ -69,7 +69,7 @@ redirect_from:
   font-family: 'Inter', sans-serif;
   font-size: 0.95rem;
   font-weight: 400;
-  line-height: 1.8;
+  line-height: 1.7;
   padding-left: 1.6rem;
   margin-top: 0.5rem;
 }
