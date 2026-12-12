@@ -76,7 +76,7 @@ redirect_from:
 
 /* Spacing between papers */
 .paper-list li {
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.5rem;
   padding-left: 0.25rem;
 }
 
