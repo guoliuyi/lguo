@@ -74,8 +74,9 @@ redirect_from:
   margin-top: 0.5rem;
 }
 
+/* Spacing between papers */
 .paper-list li {
-  margin-bottom: 1rem;
+  margin-bottom: 0.6rem;
   padding-left: 0.25rem;
 }
 
