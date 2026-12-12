@@ -7,6 +7,115 @@ redirect_from:
   - /about.html
 ---
 
+<!-- Google Fonts: Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* Overall homepage typography */
+.page__content {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+               'Segoe UI', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: -0.01em;
+  color: #27313f;
+}
+
+/* Profile header */
+.profile-header {
+  margin-bottom: 2rem;
+}
+
+/* Name */
+.profile-header .name {
+  font-family: 'Inter', sans-serif;
+  font-size: 2.15rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.3;
+  color: #182536;
+  margin-bottom: 0.6rem;
+}
+
+/* Academic information */
+.profile-header .meta {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: #445064;
+  margin-bottom: 0.3rem;
+}
+
+/* Section headings */
+.page__content h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+  color: #182536;
+  margin-top: 2.2rem;
+  margin-bottom: 1.1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e5e9ef;
+}
+
+/* Research paper lists */
+.paper-list {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.8;
+  padding-left: 1.6rem;
+  margin-top: 0.5rem;
+}
+
+.paper-list li {
+  margin-bottom: 1rem;
+  padding-left: 0.25rem;
+}
+
+/* Publication status */
+.paper-list .status {
+  font-size: 0.9em;
+  font-weight: 400;
+  color: #64748b;
+}
+
+/* Links */
+.page__content a {
+  color: #0056b3;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.page__content a:hover {
+  color: #003d7a;
+  text-decoration: underline;
+}
+
+/* Mobile typography */
+@media (max-width: 600px) {
+  .profile-header .name {
+    font-size: 1.85rem;
+  }
+
+  .page__content h2 {
+    font-size: 1.2rem;
+  }
+
+  .paper-list {
+    padding-left: 1.3rem;
+  }
+}
+</style>
+
+
 <div class="profile-header" style="margin-bottom:1.5em;">
   <div class="name" style="font-size:2rem; font-weight:600; margin-bottom:0.5em;">
     Liuyi Guo
