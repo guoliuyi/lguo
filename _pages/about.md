@@ -81,7 +81,7 @@ redirect_from:
 
 /* Publication status */
 .paper-list .status {
-  font-size: 0.95em;
+  font-size: 1em;
   font-weight: 400;
   color: #64748b;
 }
